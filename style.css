@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#main {
+  display: flex;
+  height: 80vh;
+  width: 100vw;
+  border: 1px solid green;
+}
+
+#left,
+#right {
+  border: 2px solid black;
+  width: 50%;
+}
+
+#left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.to-do {
+  display: flex;
+
+  flex-direction: column;
+  width: 70%;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.w{
+    width: 70%;
+}
+
+#right{
+    padding: 20px;
+}
+
+.card{
+    background-color: lightblue;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.delBtn{
+    width: fit-content;
+    height: fit-content;
+}
